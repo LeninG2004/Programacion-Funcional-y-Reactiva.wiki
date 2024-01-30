@@ -2,14 +2,22 @@ Cuando se habla de programación reactiva, especialmente en el contexto de bibli
 
 Los operadores son las piezas esenciales que permiten que el código asincrónico sea compuesto fácilmente de forma declarativa.
 
-Existen infinidad de operadores, clasificados en grupos:
+**Existen infinidad de operadores, clasificados en grupos:**
 
 Operadores de creación
+
 Operadores de transformación
+
 Operadores de filtrado
+
 Operadores de combinación
+
 Operadores de multidifusión
+
 Operadores de manejo de errores
+
 Operadores de utilidad
+
 Operadores de condicionales y booleanos
+
 Operadores de matematicos
