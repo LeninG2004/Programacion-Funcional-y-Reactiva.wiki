@@ -10,6 +10,7 @@
 **Modelo de Programación Declarativa:** La programación reactiva a menudo adopta un enfoque declarativo, facilitando la expresión de lógica compleja de manera más clara y concisa.
 
 **Desventajas:**
+
 **Complejidad Inicial:** La adopción de la programación reactiva puede ser compleja al principio. Los desarrolladores deben comprender nuevos conceptos y patrones, lo que puede aumentar la curva de aprendizaje.
 
 **Posible Overhead:** Si no se utiliza correctamente, la programación reactiva puede introducir un overhead adicional(se refiere a cualquier recurso adicional o costo que se agrega a una operación y que no contribuye directamente a su funcionalidad principal.). La gestión incorrecta de flujos de datos puede llevar a un rendimiento subóptimo.
