@@ -1,4 +1,5 @@
 **Ventajas:**
+
 **Responsividad:** Las aplicaciones reactivas son altamente responsivas, respondiendo de manera rápida a los eventos y cambios en el sistema. Esto mejora la experiencia del usuario y la percepción de la velocidad de la aplicación.
 
 **Escalabilidad:** La programación reactiva facilita la escalabilidad de las aplicaciones. Pueden adaptarse fácilmente a aumentos de carga al agregar o quitar recursos según sea necesario, lo que permite un rendimiento óptimo en diferentes condiciones.
