@@ -1,3 +1,7 @@
+El Manifiesto Reactivo establece los principios fundamentales de la programación reactiva, destacando la importancia de la resiliencia, la elasticidad, la responsividad y la orientación a mensajes. Está destinado a guiar el diseño de sistemas reactivos.
+
+En otras palabras, reactivo es algo que responde con “facilidad a un estímulo”. Los sistemas reactivos reaccionan a los eventos (dirigidos por eventos), reaccionan a la carga (escalables), reaccionan a los fallos y errores (son resilientes) y reaccionan a los usuarios (son responsivos).
+
 El Manifiesto Reactivo se compone de los siguientes principios:
 
 Responsivo: Los sistemas reactivos se mantienen responsivos a pesar de la carga y los errores. Brindan una experiencia de usuario coherente y predecible, ofreciendo respuestas rápidas ante las solicitudes.
@@ -8,4 +12,3 @@ Resiliente: La resiliencia es fundamental en los sistemas reactivos. Deben ser c
 
 Orientado a mensajes: Los componentes del sistema reactivos se comunican a través de mensajes asincrónicos, lo que permite una mejor composición y aislamiento, además de facilitar la creación de sistemas distribuidos.
 
-El Manifiesto Reactivo se elaboró como una guía para el desarrollo de sistemas que deben manejar cargas de trabajo exigentes y estar preparados para enfrentar condiciones cambiantes. Estos principios orientan a los desarrolladores hacia la construcción de sistemas que sean más adaptables, eficientes y capaces de responder a las demandas del entorno de manera más efectiva.
